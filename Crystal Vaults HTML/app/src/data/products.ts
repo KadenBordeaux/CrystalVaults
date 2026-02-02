@@ -1,0 +1,133 @@
+import type { Product, Review } from '@/types';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Premium Bundle',
+    price: 24.99,
+    stock: 1200,
+    description: 'Our most popular package with essential premium features',
+    category: 'Bundles',
+  },
+  {
+    id: '2',
+    name: 'Starter Pack',
+    price: 9.99,
+    stock: 5000,
+    description: 'Perfect for beginners - everything you need to get started',
+    category: 'Starter',
+  },
+  {
+    id: '3',
+    name: 'Deluxe Collection',
+    price: 49.99,
+    stock: 750,
+    description: 'Exclusive deluxe items with bonus features included',
+    category: 'Premium',
+  },
+  {
+    id: '4',
+    name: 'Elite Tier',
+    price: 129.99,
+    stock: 400,
+    description: 'Elite access with priority support and exclusive perks',
+    category: 'Elite',
+  },
+  {
+    id: '5',
+    name: 'Platinum Access',
+    price: 299.99,
+    stock: 150,
+    description: 'Platinum membership with lifetime benefits',
+    category: 'Platinum',
+  },
+  {
+    id: '6',
+    name: 'Ultimate Package',
+    price: 599.99,
+    stock: 75,
+    description: 'The ultimate experience - everything unlocked',
+    category: 'Ultimate',
+  },
+  {
+    id: '7',
+    name: 'Pro Tools Set',
+    price: 39.99,
+    stock: 890,
+    description: 'Professional tools for advanced users',
+    category: 'Tools',
+  },
+  {
+    id: '8',
+    name: 'VIP Membership',
+    price: 79.99,
+    stock: 600,
+    description: 'VIP status with exclusive monthly rewards',
+    category: 'Membership',
+  },
+  {
+    id: '9',
+    name: 'Creator Bundle',
+    price: 149.99,
+    stock: 320,
+    description: 'Complete toolkit for content creators',
+    category: 'Creator',
+  },
+  {
+    id: '10',
+    name: 'Gaming Pack',
+    price: 34.99,
+    stock: 1500,
+    description: 'Enhanced gaming experience with premium mods',
+    category: 'Gaming',
+  },
+  {
+    id: '11',
+    name: 'Developer Kit',
+    price: 199.99,
+    stock: 280,
+    description: 'Full development suite with API access',
+    category: 'Developer',
+  },
+  {
+    id: '12',
+    name: 'Enterprise License',
+    price: 999.99,
+    stock: 50,
+    description: 'Commercial license for business use',
+    category: 'Enterprise',
+  },
+];
+
+export const reviews: Review[] = [
+  {
+    username: 'SkylarMC',
+    text: 'Amazing service, got everything instantly. Best marketplace out there!',
+    date: '2/15/2026',
+  },
+  {
+    username: 'NeonGamer',
+    text: 'Super secure and reliable. Transactions completed in seconds.',
+    date: '2/14/2026',
+  },
+  {
+    username: 'PhantomVault',
+    text: 'The support team is incredible. Responded to my question within minutes.',
+    date: '2/13/2026',
+  },
+  {
+    username: 'EchoTrade',
+    text: 'Crystal Vaults has the best prices and instant delivery. Nothing beats it!',
+    date: '2/12/2026',
+  },
+  {
+    username: 'CyberHawk',
+    text: 'Been using this for months, never had a single issue. Highly recommended!',
+    date: '2/11/2026',
+  },
+  {
+    username: 'NovaStar',
+    text: 'The automated delivery is lightning fast. Got my items in under a minute!',
+    date: '2/10/2026',
+  },
+];
